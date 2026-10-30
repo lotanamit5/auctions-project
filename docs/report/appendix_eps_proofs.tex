@@ -1,9 +1,118 @@
-% Appendix for Section 2 (complementarity model): the moment LP and the proof of the fixed-menu theorem.
-% Propositions 1-5 are proved in the body.  Requires \appendix before inclusion.
+% Appendix for Section 2 (complementarity model): proofs of Propositions 1-5, the moment LP and the
+% proof of the fixed-menu theorem.  Requires \appendix before inclusion.
 \section{Proofs for the complementarity model}
 \label{app:eps}
 
 Throughout, agent~1 has type $(x,1-x)$, agent~2 has $(y,1-y)$, and $u_v(z_1,z_2)=vz_1+(1-v)z_2+\varepsilon z_1z_2$.
+
+\paragraph{Proof of Proposition~\ref{prop:fb}.}
+Let $(z_1,z_2)$ be agent 1's allocation; agent 2 receives
+$(1-z_1,1-z_2)$. Total welfare is
+\[
+W(z_1,z_2)=1+(x-y)(z_1-z_2)
+ +\varepsilon\big[z_1z_2+(1-z_1)(1-z_2)\big].
+\]
+This function is affine in either coordinate with the other fixed, hence a
+maximum on $[0,1]^2$ occurs at a corner. Allocating both goods to one agent
+produces $1+\varepsilon$; splitting them according to their relative marginal
+values produces $1+|x-y|$. A randomized allocation is a mixture of deterministic
+allocations and cannot improve on their maximum. Thus
+$\mathrm{OPT}(x,y)=1+\max\{\varepsilon,|x-y|\}$.
+\qed
+
+\paragraph{Proof of Proposition~\ref{prop:menu}.}
+Let $M$ be the dictator's report-independent menu of lotteries, and let the
+mechanism choose an expected-utility maximizer in $M$ for each reported type.
+If the agent is dictator, truthful reporting obtains her preferred lottery in
+$M$, whereas a misreport can only select another element of $M$. If the other
+agent is dictator, the first agent's report has no effect. Since the lottery
+that picks the dictator is independent of both reports, truthful reporting is
+a dominant strategy. The argument does not require additive valuations and
+therefore continues to hold in the presence of complementarities.
+\qed
+
+\paragraph{Proof of Proposition~\ref{prop:eps_lip_properties}.}
+Put $P(t)=Q(t)Q(1-t)$. On the interior of the frontier,
+\[
+P''(t)=Q''(t)Q(1-t)-2Q'(t)Q'(1-t)+Q(t)Q''(1-t)\le0.
+\]
+In fact the strict concavity of the positive-weight additive terms (and of $P$
+on the interior) makes $F_v$ strictly concave; continuity gives a unique
+maximizer on the compact interval. Furthermore,
+\[
+\frac{\partial^2 F_v}{\partial t\,\partial v}
+=Q'(t)+Q'(1-t)>0.
+\]
+Thus $F_v$ has increasing differences in $(t,v)$, so its unique maximizer is
+nondecreasing in the type $v$. The menu of bundles is fixed
+independently of either report. Truthful reporting selects the dictator's
+most-preferred member of this menu; a misreport can only select another
+menu member. A non-dictator's report has no effect, and dictator selection
+is report-independent. Hence truthful reporting is weakly dominant.
+\qed
+
+\paragraph{Proof of Proposition~\ref{prop:additive-lip}.}
+The additive allocation rule maps a report $r\in[0,1]$ to
+\[
+t_0(r)=\operatorname{clip}_{[0,1]}\!\left(\frac{r(a+2b)-b}{a}\right),
+\]
+where $a,b$ are the LIP frontier parameters. As $r$ varies from $0$ to
+$1$, this continuous clipped affine map reaches every $t\in[0,1]$.
+Consequently, a dictator can induce any frontier point, including the
+maximizer $t^\star(v)$ of her true utility $F_v$.
+The original rule generally chooses $t_0(v)$ rather than $t^\star(v)$;
+when these differ, misreporting to induce $t^\star(v)$ strictly improves
+utility. For example, for an interior type $v$ whose additive optimizer
+$t_0(v)$ is neither $1/2$ nor a boundary point, the derivative of the
+complementarity contribution is $\varepsilon P'(t_0(v))$, which is
+nonzero because $P$ is symmetric and strictly concave, so $P'(t)=0$ only at $t=1/2$.
+
+Let $F_v^0$ denote the additive objective. Since $t_0(v)$ maximizes $F_v^0$,
+for every available $t$,
+\[
+F_v^\varepsilon(t)-F_v^\varepsilon(t_0(v))
+\le\varepsilon\bigl[P(t)-P(t_0(v))\bigr]
+\le\varepsilon Q(\tfrac12)^2.
+\]
+The last inequality uses $P(t)\le P(1/2)=Q(1/2)^2$ for the symmetric
+concave frontier. The agent is dictator with probability $1/2$ and has
+no influence when she is not dictator, giving the stated ex-ante bound.
+\qed
+
+\paragraph{Proof of Proposition~\ref{prop:nested_lip}.}
+Let $U\sim\operatorname{Unif}[0,1]$, and give item $j$ to the dictator
+if $U<m_j$. The dictator receives both items with probability
+$\min(m_1,m_2)$, while the non-dictator receives both with probability
+$1-\max(m_1,m_2)$. The deterministic fractional bundle instead gives the complementarity
+terms $m_1m_2$ and $(1-m_1)(1-m_2)$. The inequalities
+\[
+\min(m_1,m_2)\ge m_1m_2,\qquad
+1-\max(m_1,m_2)\ge(1-m_1)(1-m_2)
+\]
+prove the welfare comparison for $\varepsilon\ge0$. Since the new menu
+is report-independent, the fixed-menu strategy-proofness argument applies.
+
+For nested LIP, write $m_1=Q(t)$ and $m_2=Q(1-t)$. The dictator maximizes
+\[
+G_v(t)=vQ(t)+(1-v)Q(1-t)
+       +\varepsilon\min\{Q(t),Q(1-t)\}.
+\]
+The symmetric concave frontier has $Q'\ge0$ decreasing. For $t<1/2$,
+\[
+G_v'(t)=(v+\varepsilon)Q'(t)-(1-v)Q'(1-t)
+\ge Q'(t)-Q'(1-t)\ge0
+\]
+when $\varepsilon\ge1$. For $t>1/2$,
+\[
+G_v'(t)=vQ'(t)-(1-v+\varepsilon)Q'(1-t)
+\le Q'(t)-Q'(1-t)\le0.
+\]
+Hence a dictator chooses $t=1/2$ (possibly among tied choices), at
+which $m_1=m_2$. The nested lottery allocates both items to one agent
+or both to the other with probability one. Every realization therefore
+has welfare $1+\varepsilon$, which equals the first-best value when
+$\varepsilon\ge1$ (Proposition~\ref{prop:fb}).
+\qed
 
 \paragraph{The moment LP.} For a lottery over bundles, agent~1's expected utility is
 $x\,m_1+(1-x)\,m_2+\varepsilon\,m_{12}$ and agent~2's is

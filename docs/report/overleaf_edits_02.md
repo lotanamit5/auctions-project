@@ -243,6 +243,13 @@ menus) and both LIP variants above.
 ```
 ובמשפט עצמו להחליף "by the two-item menu" ב-"by the deterministic two-item menu".
 
+
+### 17. ההוכחות עוברות לנספח [כבר ב-repo]
+
+הוחלט ובוצע (2026-10-30): ההוכחות של טענות 1 עד 5 עברו מגוף סקשן 2 לנספח `appendix_eps_proofs.tex`,
+כל אחת בפסקה "Proof of Proposition~\ref{...}". מתחת לכל טענה בגוף נשאר משפט "Proof sketch" אחד עם הפניה לנספח.
+ההוכחה של טענה 1 נוקתה מסוגריים מיותרים ומטקסט בהערה (שריד של P5 הישן).
+
 ---
 
 ## מה נבדק ונמצא תקין בגרסה של השותפה
