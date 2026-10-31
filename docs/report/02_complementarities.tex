@@ -147,14 +147,22 @@ an optimal misreport is bounded above by $\Delta U\leq \varepsilon Q(\tfrac12)^2
 $\varepsilon$-optimal bundle by misreporting; what she gains is at most the complementarity term
 $\varepsilon Q(\tfrac12)^2$, halved by the coin. Full proof in Appendix~\ref{app:eps}.
 
-\begin{proposition}[Nested LIP lotteries]\label{prop:nested_lip}
-Replace the deterministic fractional bundle $(m_1,m_2)$ by the lottery over whole items
-``draw $U\sim\operatorname{Unif}[0,1]$; the dictator wins item $j$ iff $U<m_j$''. The expected
-shares, hence both agents' additive utilities, are unchanged, while the expected complementarity
-term weakly increases for \emph{both} agents. If the resulting menu of lotteries is fixed, choosing one's
-preferred lottery from it remains strategy-proof. Under the symmetric
-LIP frontier, nested LIP attains first-best welfare $1+\varepsilon$ for
-$\varepsilon\ge1$.
+\paragraph{Randomising over whole items.} In the paper's additive model, a share $m_j$ of item $j$
+and a probability $m_j$ of winning all of it are worth the same, so a menu gains nothing from
+lotteries. With complementarities they differ: the term $\varepsilon z_1z_2$ rewards holding both
+items together, and a lottery can make the two items go to the same agent. Can $\varepsilon$-aware
+LIP then be improved by changing only how its shares are delivered, keeping the menu fixed? In
+\emph{nested LIP} the dictator chooses $(m_1,m_2)$ from the same frontier and receives it as the
+lottery ``draw $U\sim\operatorname{Unif}[0,1]$; she wins item $j$ iff $U<m_j$''.
+
+\begin{proposition}[Nested LIP]\label{prop:nested_lip}
+\begin{enumerate}[nosep,label=(\alph*)]
+\item For every bundle $(m_1,m_2)$, the nested lottery gives both agents the same expected shares
+  and a weakly larger expected complementarity term, so in expectation it is weakly better for
+  both agents than the deterministic fractional bundle.
+\item Nested LIP is strategy-proof.
+\item For $\varepsilon\ge1$, nested LIP attains the first-best welfare $1+\varepsilon$ at every profile.
+\end{enumerate}
 \end{proposition}
 \emph{Proof sketch.} With one draw the dictator gets both items with probability $\min(m_1,m_2)\ge m_1m_2$,
 and symmetrically for the other agent; for $\varepsilon\ge1$ every dictator chooses $m_1=m_2$, so the two
