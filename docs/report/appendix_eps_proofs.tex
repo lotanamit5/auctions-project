@@ -126,7 +126,7 @@ McCormick constraints; restricting types only relaxes constraints, so its value 
 strategy-proof mechanism on the continuum. Utilities are affine in the own type, so the
 adjacent-type reduction of Appendix~\ref{app:repl} applies. \qed
 
-\paragraph{Proof of Theorem~\ref{thm:menu_bound}.} Let the dictator of type $x$ choose the lottery with moments
+\paragraph{Proof of Theorem~\ref{thm:menu_bound}.} Let $0\le\varepsilon\le1$, and let the dictator of type $x$ choose the lottery with moments
 $m=(m_1,m_2,m_{12})$, $m_{12}\le\min(m_1,m_2)$, and let the other agent have type $y$. The branch
 welfare is
 \[
@@ -138,14 +138,14 @@ $p=a_1-a_2$, $q=c_2-c_1$. Using $a_{12}\le a_2$, $c_{12}\le c_1$,
 W(1,1)\le(1+\varepsilon)-\varepsilon|p|,\quad W(0,0)\le(1+\varepsilon)-\varepsilon|q|,\quad
 W(1,0)=\tfrac12[B(1,0,m(1))+B(0,1,m(0))]\le(1+\varepsilon)+\tfrac12(1-\varepsilon)(p+q),
 \]
-with first bests $1+\varepsilon$, $1+\varepsilon$, $2$. The minimum of the three ratios is concave and
+with first bests $1+\varepsilon$, $1+\varepsilon$, $2$ (the last because $\varepsilon\le1$). The minimum of the three ratios is concave and
 symmetric in $(p,q)$, hence maximised at $p=q=s$, where $(1+\varepsilon-\varepsilon s)/(1+\varepsilon)$ and
 $[(1+\varepsilon)+(1-\varepsilon)s]/2$ are equalised at $s^\star=(1-\varepsilon^2)/(1+2\varepsilon-\varepsilon^2)$,
 giving $\rho_B$. \emph{(ii) Middle type.} On the four profiles $(\tfrac12,0),(1,\tfrac12),(0,\tfrac12),(\tfrac12,1)$
 (first best $\tfrac32$ when $\varepsilon\le\tfrac12$) the middle type's two branches sum to
 $2(1+\varepsilon)-2\varepsilon(r_1+r_2)+4\varepsilon r_{12}\le2(1+\varepsilon)$, and each extreme type's cross
 branch is at most $(1+\varepsilon)+\max(0,\tfrac12-\varepsilon)$; summing, $\sum W\le4(1+\varepsilon)+2(\tfrac12-\varepsilon)$,
-so some profile has ratio at most $(5+2\varepsilon)/6=\rho_A$. \emph{Tightness.} For $\varepsilon\ge\tfrac12$
+so some profile has ratio at most $(5+2\varepsilon)/6=\rho_A$. \emph{Tightness.} For $\tfrac12\le\varepsilon\le1$
 the menu $\{(s^\star,0),(0,s^\star)\}$ has, on same-side profiles, $|x-y|\le\tfrac12\le\varepsilon$ so
 $\mathrm{OPT}=1+\varepsilon$ and ratio $(1+\varepsilon-\varepsilon s^\star)/(1+\varepsilon)=\rho_B$; on opposite sides
 the ratio $[(1+\varepsilon)+(x-y-\varepsilon)s^\star]/(1+\max(\varepsilon,x-y))$ is decreasing in $x-y$ and equals
